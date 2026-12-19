@@ -1,0 +1,10 @@
+.DS_Store
+__MACOSX/
+__pycache__/
+EFI/
+local/
+*.zip
+*.efi
+*.aml
+*.kext/
+*.log
